@@ -1,3 +1,5 @@
+> **Development branch — not a stable release.** [Development archive and test records](docs/research/2026-12-20-development-archive.md) · [Published main branch](https://github.com/haqzo/better-items-/tree/main)
+
 # Better Items
 
 A PokeMMO item icon mod that refines the game's original artwork with cleaner edges, smoother shading and improved readability. The designs, colours, item IDs and file names stay familiar — just cleaner and easier to recognise.
